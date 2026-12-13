@@ -19,6 +19,14 @@ docs/recaptcha-guard.js
 firebase-debug.log
 firebase.json
 .github/
+!.github/
+.github/*
+!.github/workflows/
+.github/workflows/*
+!.github/workflows/code-quality.yml
+!.github/scripts/
+.github/scripts/*
+!.github/scripts/check_site.py
 docs/comments-widget.js
 .firebaserc
 readme.md
