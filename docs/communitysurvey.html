@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community Feedback Survey — r/MemeExchangeCommunism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --orange: #ff4500;
+      --orange-hover: #d83a00;
+      --ease: cubic-bezier(.22,1,.36,1);
+    }
+    html, html[data-theme="dark"] {
+      --bg:#0a0a0b; --bg1:#0f0f11; --bg2:#141416; --bg3:#1a1a1e;
+      --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.04);
+      --tx:#f0f0f4; --tx2:rgba(240,240,244,.58); --tx3:rgba(240,240,244,.32);
+      --orange-soft:rgba(255,69,0,.10); --nav-bg:rgba(10,10,11,.88);
+    }
+    html[data-theme="light"] {
+      --bg:#fafafa; --bg1:#f5f5f7; --bg2:#fff; --bg3:#f0f0f3;
+      --line:rgba(0,0,0,.09); --line2:rgba(0,0,0,.05);
+      --tx:#111113; --tx2:rgba(17,17,19,.58); --tx3:rgba(17,17,19,.34);
+      --orange-soft:rgba(255,69,0,.07); --nav-bg:rgba(250,250,250,.88);
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    html { scroll-behavior:smooth; }
+    body {
+      min-height:100vh; background:var(--bg); color:var(--tx);
+      font-family:'Geist',system-ui,sans-serif; line-height:1.55;
+      -webkit-font-smoothing:antialiased;
+    }
+    body::before {
+      content:''; position:fixed; inset:0; z-index:-1; pointer-events:none;
+      background-image:linear-gradient(var(--line2) 1px,transparent 1px),linear-gradient(90deg,var(--line2) 1px,transparent 1px);
+      background-size:64px 64px;
+      mask-image:radial-gradient(ellipse 85% 55% at 50% 0%,#000,transparent 75%);
+    }
+    a { color:inherit; text-decoration:none; }
+    button, input, textarea { font:inherit; }
+    ::selection { background:var(--orange); color:white; }
+
+    .nav {
+      position:sticky; top:0; z-index:50; height:58px;
+      display:flex; align-items:center; justify-content:space-between;
+      padding:0 clamp(16px,4vw,40px); background:var(--nav-bg);
+      border-bottom:1px solid var(--line); backdrop-filter:blur(20px);
+    }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:.88rem; }
+    .brand-mark {
+      width:30px; height:30px; display:grid; place-items:center;
+      border-radius:8px; background:var(--orange); color:white; font-size:16px;
+    }
+    .nav-actions { display:flex; align-items:center; gap:8px; }
+    .icon-button {
+      width:34px; height:34px; display:grid; place-items:center;
+      border:1px solid var(--line); border-radius:8px; background:var(--bg3);
+      color:var(--tx2); cursor:pointer;
+    }
+    .reddit-link {
+      display:inline-flex; align-items:center; min-height:34px; padding:0 14px;
+      border-radius:8px; background:var(--orange); color:white;
+      font-size:.82rem; font-weight:700;
+    }
+
+    .page { width:min(780px,calc(100% - 32px)); margin:0 auto; padding:56px 0 80px; }
+    .eyebrow {
+      display:inline-flex; align-items:center; gap:8px; margin-bottom:18px;
+      border:1px solid rgba(255,69,0,.24); border-radius:999px;
+      background:var(--orange-soft); color:var(--orange);
+      padding:5px 12px; font-size:.68rem; font-weight:800; letter-spacing:1.8px;
+      text-transform:uppercase;
+    }
+    .eyebrow-dot { width:7px; height:7px; border-radius:50%; background:var(--orange); box-shadow:0 0 12px rgba(255,69,0,.7); }
+    h1 {
+      max-width:700px; font-family:'Instrument Serif',Georgia,serif;
+      font-size:clamp(2.5rem,7vw,4.2rem); line-height:.98; letter-spacing:-1.5px;
+      margin-bottom:16px;
+    }
+    h1 em { color:var(--orange); font-style:italic; }
+    .intro { max-width:610px; color:var(--tx2); font-size:.95rem; margin-bottom:30px; }
+
+    .progress {
+      position:sticky; top:58px; z-index:40;
+      display:flex; align-items:center; gap:12px;
+      border:1px solid var(--line); border-bottom:0; border-radius:12px 12px 0 0;
+      background:var(--bg2); padding:12px 18px;
+    }
+    .progress-track { flex:1; height:5px; overflow:hidden; border-radius:99px; background:var(--bg4,var(--bg3)); }
+    .progress-fill { width:0; height:100%; border-radius:99px; background:var(--orange); transition:width .25s ease; }
+    .progress-label { min-width:62px; text-align:right; color:var(--orange); font-size:.75rem; font-weight:800; }
+
+    .form-card { border:1px solid var(--line); border-radius:0 0 12px 12px; background:var(--bg1); overflow:hidden; }
+    .form-head {
+      position:relative; overflow:hidden; background:var(--orange); color:white;
+      padding:22px clamp(18px,4vw,28px);
+    }
+    .form-head::after {
+      content:''; position:absolute; right:-70px; top:-90px;
+      width:220px; height:220px; border-radius:50%; background:rgba(255,255,255,.08);
+    }
+    .form-head h2 { position:relative; z-index:1; font-family:'Instrument Serif',serif; font-size:1.5rem; }
+    .form-head p { position:relative; z-index:1; color:rgba(255,255,255,.78); font-size:.78rem; }
+
+    .section-title {
+      display:flex; align-items:center; gap:12px;
+      background:var(--bg2); border-bottom:1px solid var(--line);
+      padding:16px clamp(18px,4vw,28px); color:var(--orange);
+      font-size:.7rem; font-weight:800; letter-spacing:1.6px; text-transform:uppercase;
+    }
+    .section-title::after { content:''; height:1px; flex:1; background:var(--line); }
+    .question {
+      padding:18px clamp(18px,4vw,28px); border-bottom:1px solid var(--line2);
+      opacity:0; transform:translateY(8px); transition:opacity .35s var(--ease),transform .35s var(--ease);
+    }
+    .question.visible { opacity:1; transform:none; }
+    .question-label { display:block; margin-bottom:10px; font-size:.88rem; font-weight:650; }
+    .required { color:var(--orange); }
+    .question-number { color:var(--tx3); font-family:'Instrument Serif',serif; margin-right:5px; }
+
+    .options { display:flex; flex-direction:column; gap:7px; }
+    .option {
+      display:flex; align-items:center; gap:11px; min-height:42px;
+      border:1px solid var(--line); border-radius:9px; background:var(--bg3);
+      padding:8px 12px; cursor:pointer; transition:.18s ease;
+    }
+    .option:hover { border-color:rgba(255,69,0,.28); background:var(--bg2); }
+    .option:has(input:checked) { border-color:rgba(255,69,0,.38); background:var(--orange-soft); }
+    input[type="radio"], input[type="checkbox"] { width:16px; height:16px; accent-color:var(--orange); flex:0 0 auto; }
+    .option span { font-size:.84rem; }
+
+    .scale { display:grid; grid-template-columns:repeat(5,minmax(70px,1fr)); gap:7px; }
+    .scale.ten { grid-template-columns:repeat(10,minmax(44px,1fr)); }
+    .scale label { position:relative; }
+    .scale input { position:absolute; opacity:0; }
+    .scale span {
+      height:42px; display:grid; place-items:center; border:1px solid var(--line);
+      border-radius:8px; background:var(--bg3); color:var(--tx2); cursor:pointer;
+      font-size:.82rem; font-weight:700; transition:.18s ease;
+    }
+    .scale input:checked + span { border-color:var(--orange); background:var(--orange-soft); color:var(--orange); }
+    @media(max-width:620px) {
+      .scale.ten { grid-template-columns:repeat(5,minmax(44px,1fr)); }
+    }
+
+    textarea, .text-input {
+      width:100%; border:1px solid var(--line); border-radius:9px;
+      background:var(--bg3); color:var(--tx); outline:none; padding:10px 12px;
+      transition:.18s ease;
+    }
+    textarea { min-height:92px; resize:vertical; }
+    textarea::placeholder, .text-input::placeholder { color:var(--tx3); }
+    textarea:focus, .text-input:focus { border-color:var(--orange); box-shadow:0 0 0 3px rgba(255,69,0,.10); background:var(--bg2); }
+    .field-error { border-color:#ef4444!important; box-shadow:0 0 0 3px rgba(239,68,68,.10)!important; }
+    .error-message {
+      display:none; margin:12px 18px 0; border:1px solid rgba(239,68,68,.28);
+      border-radius:9px; background:rgba(239,68,68,.07); color:#ef7777;
+      padding:10px 12px; font-size:.82rem;
+    }
+    .submit-row {
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      border-top:1px solid var(--line); background:var(--bg2); padding:16px clamp(18px,4vw,28px);
+    }
+    .clear-button { border:0; background:none; color:var(--tx3); cursor:pointer; text-decoration:underline; font-size:.8rem; }
+    .submit-button {
+      border:0; border-radius:9px; background:var(--orange); color:white;
+      min-height:44px; padding:0 22px; cursor:pointer; font-weight:800;
+      box-shadow:0 8px 24px rgba(255,69,0,.22); transition:.18s ease;
+    }
+    .submit-button:hover { background:var(--orange-hover); transform:translateY(-1px); }
+
+    #success {
+      display:none; text-align:center; border:1px solid var(--line); border-radius:12px;
+      background:var(--bg1); padding:64px 24px;
+    }
+    .success-mark {
+      width:64px; height:64px; display:grid; place-items:center; margin:0 auto 18px;
+      border-radius:50%; background:var(--orange); color:white; font-size:26px;
+      box-shadow:0 0 0 10px rgba(255,69,0,.10);
+    }
+    #success h2 { font-family:'Instrument Serif',serif; font-size:2rem; margin-bottom:8px; }
+    #success p { color:var(--tx2); }
+    @media(max-width:520px) {
+      .reddit-link { display:none; }
+      .page { width:min(100% - 20px,780px); padding-top:38px; }
+      .submit-row { flex-direction:column-reverse; align-items:stretch; }
+      .submit-button { width:100%; }
+      .clear-button { align-self:center; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="index.html"><span class="brand-mark">☭</span><span>r/MemeExchangeCommunism</span></a>
+    <div class="nav-actions">
+      <button class="icon-button" id="theme-btn" type="button" aria-label="Toggle theme">☾</button>
+      <a class="reddit-link" href="https://www.reddit.com/r/memeexchangecommunism/" target="_blank">Visit Reddit</a>
+    </div>
+  </nav>
+
+  <main class="page">
+    <div class="eyebrow"><span class="eyebrow-dot"></span> Community pulse</div>
+    <h1>Community <em>Feedback Survey</em></h1>
+    <p class="intro">Help shape the future of r/MemeExchangeCommunism. Your feedback is used to improve moderation, meme quality, community features and MemeCurrency.</p>
+
+    <div class="progress"><div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div><span class="progress-label" id="progress-label">0 / 33</span></div>
+
+    <iframe name="gf-target" style="display:none" aria-hidden="true"></iframe>
+    <form class="form-card" id="survey" action="https://docs.google.com/forms/d/e/1FAIpQLSfSeD3JrtrzESpu9BhYG5vFd2Xyje5PlwOrU8RE8TLghpJNwQ/formResponse" method="POST" target="gf-target" novalidate>
+      <div class="form-head"><h2>Community Feedback Survey</h2><p>All questions marked * are required.</p></div>
+      <div class="error-message" id="error-message">Please answer every required question before submitting.</div>
+
+      <div class="section-title">Membership & experience</div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">1.</span>How long have you been a member of the subreddit? <span class="required">*</span></label>
+        <div class="options">
+          <label class="option"><input type="radio" name="entry.466501651" value="Less than a week" required><span>Less than a week</span></label>
+          <label class="option"><input type="radio" name="entry.466501651" value="1 week – 1 month"><span>1 week – 1 month</span></label>
+          <label class="option"><input type="radio" name="entry.466501651" value="1–6 months"><span>1–6 months</span></label>
+          <label class="option"><input type="radio" name="entry.466501651" value="6–12 months"><span>6–12 months</span></label>
+          <label class="option"><input type="radio" name="entry.466501651" value="1 years +"><span>1 year or more</span></label>
+        </div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">2.</span>How frequently do you visit the subreddit? <span class="required">*</span></label>
+        <div class="options">
+          <label class="option"><input type="radio" name="entry.1140594570" value="Multiple times daily" required><span>Multiple times daily</span></label>
+          <label class="option"><input type="radio" name="entry.1140594570" value="Once daily"><span>Once daily</span></label>
+          <label class="option"><input type="radio" name="entry.1140594570" value="A few times a week"><span>A few times a week</span></label>
+          <label class="option"><input type="radio" name="entry.1140594570" value="Once a week"><span>Once a week</span></label>
+          <label class="option"><input type="radio" name="entry.1140594570" value="A few times a month"><span>A few times a month</span></label>
+          <label class="option"><input type="radio" name="entry.1140594570" value="Rarely"><span>Rarely</span></label>
+        </div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label">How would you rate your overall experience? <span class="required">*</span></label>
+        <div class="scale ten">
+          <label><input type="radio" name="entry.516941329" value="1" required><span>1</span></label><label><input type="radio" name="entry.516941329" value="2"><span>2</span></label><label><input type="radio" name="entry.516941329" value="3"><span>3</span></label><label><input type="radio" name="entry.516941329" value="4"><span>4</span></label><label><input type="radio" name="entry.516941329" value="5"><span>5</span></label><label><input type="radio" name="entry.516941329" value="6"><span>6</span></label><label><input type="radio" name="entry.516941329" value="7"><span>7</span></label><label><input type="radio" name="entry.516941329" value="8"><span>8</span></label><label><input type="radio" name="entry.516941329" value="9"><span>9</span></label><label><input type="radio" name="entry.516941329" value="10"><span>10</span></label>
+        </div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label">What do you primarily use the subreddit for? <span class="required">*</span></label>
+        <div class="options">
+          <label class="option"><input type="checkbox" name="entry.935548791" value="Viewing memes"><span>Viewing memes</span></label>
+          <label class="option"><input type="checkbox" name="entry.935548791" value="Posting memes"><span>Posting memes</span></label>
+          <label class="option"><input type="checkbox" name="entry.935548791" value="Commenting and discussions"><span>Commenting and discussions</span></label>
+          <label class="option"><input type="checkbox" name="entry.935548791" value="Political satire"><span>Political satire</span></label>
+          <label class="option"><input type="checkbox" name="entry.935548791" value="Community events"><span>Community events</span></label>
+          <label class="option"><input type="checkbox" name="entry.935548791" value="MemeCurrency"><span>MemeCurrency</span></label>
+          <label class="option"><input type="checkbox" name="entry.935548791" value="Interacting with other members"><span>Interacting with other members</span></label>
+        </div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">5.</span>Do you feel welcome in the community? <span class="required">*</span></label>
+        <div class="options">
+          <label class="option"><input type="radio" name="entry.715667257" value="Yes" required><span>Yes</span></label><label class="option"><input type="radio" name="entry.715667257" value="Mostly"><span>Mostly</span></label><label class="option"><input type="radio" name="entry.715667257" value="Sometimes"><span>Sometimes</span></label><label class="option"><input type="radio" name="entry.715667257" value="Rarely"><span>Rarely</span></label><label class="option"><input type="radio" name="entry.715667257" value="No"><span>No</span></label>
+        </div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label">How satisfied are you with the quality of posts? <span class="required">*</span></label>
+        <div class="scale">
+          <label><input type="radio" name="entry.671171111" value="1" required><span>1</span></label><label><input type="radio" name="entry.671171111" value="2"><span>2</span></label><label><input type="radio" name="entry.671171111" value="3"><span>3</span></label><label><input type="radio" name="entry.671171111" value="4"><span>4</span></label><label><input type="radio" name="entry.671171111" value="5"><span>5</span></label>
+        </div>
+      </div>
+
+      <div class="section-title">Content & moderation</div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">7.</span>What type of content would you like to see more of? <span class="required">*</span></label>
+        <div class="options">
+          <label class="option"><input type="checkbox" name="entry.1709017666" value="Original memes"><span>Original memes</span></label><label class="option"><input type="checkbox" name="entry.1709017666" value="Political memes"><span>Political memes</span></label><label class="option"><input type="checkbox" name="entry.1709017666" value="Historical memes"><span>Historical memes</span></label><label class="option"><input type="checkbox" name="entry.1709017666" value="Satire"><span>Satire</span></label><label class="option"><input type="checkbox" name="entry.1709017666" value="Gaming memes"><span>Gaming memes</span></label><label class="option"><input type="checkbox" name="entry.1709017666" value="Dark humour"><span>Dark humour</span></label><label class="option"><input type="checkbox" name="entry.1709017666" value="Community-created content"><span>Community-created content</span></label><label class="option"><input type="checkbox" name="entry.1709017666" value="Image macros"><span>Image macros</span></label><label class="option"><input type="checkbox" name="entry.1709017666" value="Videos and clips"><span>Videos and clips</span></label>
+        </div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">8.</span>Is there too much repetitive or low-effort content? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.133861026" value="Yes, significantly" required><span>Yes, significantly</span></label><label class="option"><input type="radio" name="entry.133861026" value="Somewhat"><span>Somewhat</span></label><label class="option"><input type="radio" name="entry.133861026" value="A reasonable amount"><span>A reasonable amount</span></label><label class="option"><input type="radio" name="entry.133861026" value="Not really"><span>Not really</span></label><label class="option"><input type="radio" name="entry.133861026" value="No"><span>No</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">9.</span>How do you feel about the balance of NSFW and dark humour? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.1881561227" value="Too much" required><span>Too much</span></label><label class="option"><input type="radio" name="entry.1881561227" value="Slightly too much"><span>Slightly too much</span></label><label class="option"><input type="radio" name="entry.1881561227" value="Balanced"><span>Balanced</span></label><label class="option"><input type="radio" name="entry.1881561227" value="Too little"><span>Too little</span></label><label class="option"><input type="radio" name="entry.1881561227" value="Not interested in either"><span>Not interested in either</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">10.</span>What content would you like to see restricted or moderated more consistently? <span class="required">*</span></label>
+        <textarea name="entry.1079618525" required placeholder="Your answer"></textarea>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">11.</span>How would you rate the moderation team's performance? <span class="required">*</span></label>
+        <div class="scale"><label><input type="radio" name="entry.735596783" value="1" required><span>1</span></label><label><input type="radio" name="entry.735596783" value="2"><span>2</span></label><label><input type="radio" name="entry.735596783" value="3"><span>3</span></label><label><input type="radio" name="entry.735596783" value="4"><span>4</span></label><label><input type="radio" name="entry.735596783" value="5"><span>5</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label">Are moderation decisions consistent? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.240730752" value="Almost always" required><span>Almost always</span></label><label class="option"><input type="radio" name="entry.240730752" value="Usually"><span>Usually</span></label><label class="option"><input type="radio" name="entry.240730752" value="Sometimes"><span>Sometimes</span></label><label class="option"><input type="radio" name="entry.240730752" value="Rarely"><span>Rarely</span></label><label class="option"><input type="radio" name="entry.240730752" value="Never"><span>Never</span></label><label class="option"><input type="radio" name="entry.240730752" value="Not sure"><span>Not sure</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label">Have you ever experienced what you considered unfair moderation? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.30365344" value="Yes" required><span>Yes</span></label><label class="option"><input type="radio" name="entry.30365344" value="No"><span>No</span></label><label class="option"><input type="radio" name="entry.30365344" value="Unsure"><span>Unsure</span></label><label class="option"><input type="radio" name="entry.30365344" value="Prefer not to say"><span>Prefer not to say</span></label></div>
+      </div>
+      <div class="question">
+        <label class="question-label"><span class="question-number">14.</span>If yes, what happened?</label>
+        <textarea name="entry.73293958" placeholder="Your answer"></textarea>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">15.</span>Are the subreddit rules clear and understandable? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.1907222483" value="Completely clear" required><span>Completely clear</span></label><label class="option"><input type="radio" name="entry.1907222483" value="Mostly clear"><span>Mostly clear</span></label><label class="option"><input type="radio" name="entry.1907222483" value="Somewhat confusing"><span>Somewhat confusing</span></label><label class="option"><input type="radio" name="entry.1907222483" value="Very confusing"><span>Very confusing</span></label><label class="option"><input type="radio" name="entry.1907222483" value="I haven't read them"><span>I haven't read them</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label">Which areas of moderation need improvement? <span class="required">*</span></label>
+        <div class="options">
+          <label class="option"><input type="checkbox" name="entry.1618356173" value="Faster report handling"><span>Faster report handling</span></label><label class="option"><input type="checkbox" name="entry.1618356173" value="More consistent enforcement"><span>More consistent enforcement</span></label><label class="option"><input type="checkbox" name="entry.1618356173" value="Better communication"><span>Better communication</span></label><label class="option"><input type="checkbox" name="entry.1618356173" value="More transparent decisions"><span>More transparent decisions</span></label><label class="option"><input type="checkbox" name="entry.1618356173" value="Better appeal handling"><span>Better appeal handling</span></label><label class="option"><input type="checkbox" name="entry.1618356173" value="Less unnecessary removals"><span>Less unnecessary removals</span></label><label class="option"><input type="checkbox" name="entry.1618356173" value="Better handling of harassment"><span>Better handling of harassment</span></label><label class="option"><input type="checkbox" name="entry.1618356173" value="Better handling of discriminatory content"><span>Better handling of discriminatory content</span></label><label class="option"><input type="checkbox" name="entry.1618356173" value="Better spam prevention"><span>Better spam prevention</span></label><label class="option"><input type="checkbox" name="entry.1618356173" value="Nothing needs improvement"><span>Nothing needs improvement</span></label>
+        </div>
+      </div>
+
+      <div class="section-title">Safety & serious incidents</div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">17.</span>Do you feel safe participating in the subreddit? <span class="required">*</span></label>
+        <div class="scale"><label><input type="radio" name="entry.101055087" value="1" required><span>1</span></label><label><input type="radio" name="entry.101055087" value="2"><span>2</span></label><label><input type="radio" name="entry.101055087" value="3"><span>3</span></label><label><input type="radio" name="entry.101055087" value="4"><span>4</span></label><label><input type="radio" name="entry.101055087" value="5"><span>5</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">18.</span>Have you encountered harassment, targeted abuse or discriminatory behaviour? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.1909653618" value="Frequently" required><span>Frequently</span></label><label class="option"><input type="radio" name="entry.1909653618" value="Occasionally"><span>Occasionally</span></label><label class="option"><input type="radio" name="entry.1909653618" value="Once or twice"><span>Once or twice</span></label><label class="option"><input type="radio" name="entry.1909653618" value="Never"><span>Never</span></label><label class="option"><input type="radio" name="entry.1909653618" value="Prefer not to say"><span>Prefer not to say</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">19.</span>Do you believe serious incidents are handled adequately? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.1323224046" value="Yes" required><span>Yes</span></label><label class="option"><input type="radio" name="entry.1323224046" value="Mostly"><span>Mostly</span></label><label class="option"><input type="radio" name="entry.1323224046" value="Sometimes"><span>Sometimes</span></label><label class="option"><input type="radio" name="entry.1323224046" value="No"><span>No</span></label><label class="option"><input type="radio" name="entry.1323224046" value="I haven't witnessed any serious incidents"><span>I haven't witnessed any serious incidents</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">20.</span>Would you support a formal investigation and appeals process for serious cases? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.2121318172" value="Strongly support" required><span>Strongly support</span></label><label class="option"><input type="radio" name="entry.2121318172" value="Support"><span>Support</span></label><label class="option"><input type="radio" name="entry.2121318172" value="Neutral"><span>Neutral</span></label><label class="option"><input type="radio" name="entry.2121318172" value="Oppose"><span>Oppose</span></label><label class="option"><input type="radio" name="entry.2121318172" value="Strongly oppose"><span>Strongly oppose</span></label></div>
+      </div>
+
+      <div class="section-title">MemeCurrency & community</div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">21.</span>Have you used MemeCurrency? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.1596107380" value="Yes, regularly" required><span>Yes, regularly</span></label><label class="option"><input type="radio" name="entry.1596107380" value="Yes, occasionally"><span>Yes, occasionally</span></label><label class="option"><input type="radio" name="entry.1596107380" value="I've tried it"><span>I've tried it</span></label><label class="option"><input type="radio" name="entry.1596107380" value="I know about it but haven't used it"><span>I know about it but haven't used it</span></label><label class="option"><input type="radio" name="entry.1596107380" value="I wasn't aware of it"><span>I wasn't aware of it</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">22.</span>How would you rate MemeCurrency 26 (MCv26)? <span class="required">*</span></label>
+        <div class="scale ten">
+          <label><input type="radio" name="entry.2140451789" value="1" required><span>1</span></label><label><input type="radio" name="entry.2140451789" value="2"><span>2</span></label><label><input type="radio" name="entry.2140451789" value="3"><span>3</span></label><label><input type="radio" name="entry.2140451789" value="4"><span>4</span></label><label><input type="radio" name="entry.2140451789" value="5"><span>5</span></label><label><input type="radio" name="entry.2140451789" value="6"><span>6</span></label><label><input type="radio" name="entry.2140451789" value="7"><span>7</span></label><label><input type="radio" name="entry.2140451789" value="8"><span>8</span></label><label><input type="radio" name="entry.2140451789" value="9"><span>9</span></label><label><input type="radio" name="entry.2140451789" value="10"><span>10</span></label>
+        </div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label">Which features would you like to see in MCv27? <span class="required">*</span></label>
+        <div class="options">
+          <label class="option"><input type="checkbox" name="entry.1229453926" value="More Achievements"><span>More Achievements</span></label><label class="option"><input type="checkbox" name="entry.1229453926" value="Improved shop"><span>Improved shop</span></label><label class="option"><input type="checkbox" name="entry.1229453926" value="More purchasable flairs"><span>More purchasable flairs</span></label><label class="option"><input type="checkbox" name="entry.1229453926" value="Better Transfer history"><span>Better Transfer history</span></label><label class="option"><input type="checkbox" name="entry.1229453926" value="More Daily and weekly quests"><span>More Daily and weekly quests</span></label><label class="option"><input type="checkbox" name="entry.1229453926" value="Improved user profiles"><span>Improved user profiles</span></label><label class="option"><input type="checkbox" name="entry.1229453926" value="Better Notifications"><span>Better Notifications</span></label><label class="option"><input type="checkbox" name="entry.1229453926" value="Better Leaderboards"><span>Better Leaderboards</span></label><label class="option"><input type="checkbox" name="entry.1229453926" value="More ways to earn MC"><span>More ways to earn MC</span></label><label class="option"><input type="checkbox" name="entry.1229453926" value="More ways to spend MC"><span>More ways to spend MC</span></label><label class="option"><input type="checkbox" name="entry.1229453926" value="Improved anti-cheat systems"><span>Improved anti-cheat systems</span></label>
+        </div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label">Do you believe the currency rewards are balanced? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.1761058706" value="Too generous" required><span>Too generous</span></label><label class="option"><input type="radio" name="entry.1761058706" value="Slightly generous"><span>Slightly generous</span></label><label class="option"><input type="radio" name="entry.1761058706" value="Balanced"><span>Balanced</span></label><label class="option"><input type="radio" name="entry.1761058706" value="Too restrictive"><span>Too restrictive</span></label><label class="option"><input type="radio" name="entry.1761058706" value="Far too restrictive"><span>Far too restrictive</span></label><label class="option"><input type="radio" name="entry.1761058706" value="Not sure"><span>Not sure</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">25.</span>What new community features would you like introduced? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="checkbox" name="entry.1673638845" value="More community events"><span>More community events</span></label><label class="option"><input type="checkbox" name="entry.1673638845" value="Competitions"><span>Competitions</span></label><label class="option"><input type="checkbox" name="entry.1673638845" value="Meme contests"><span>Meme contests</span></label><label class="option"><input type="checkbox" name="entry.1673638845" value="Community polls"><span>Community polls</span></label><label class="option"><input type="checkbox" name="entry.1673638845" value="More user flairs"><span>More user flairs</span></label><label class="option"><input type="checkbox" name="entry.1673638845" value="Dedicated discussion threads"><span>Dedicated discussion threads</span></label><label class="option"><input type="checkbox" name="entry.1673638845" value="Community projects"><span>Community projects</span></label><label class="option"><input type="checkbox" name="entry.1673638845" value="More organised content categories"><span>More organised content categories</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">26.</span>Would you like the subreddit to have more community involvement in major decisions? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.1354911129" value="Definitely" required><span>Definitely</span></label><label class="option"><input type="radio" name="entry.1354911129" value="Probably"><span>Probably</span></label><label class="option"><input type="radio" name="entry.1354911129" value="Neutral"><span>Neutral</span></label><label class="option"><input type="radio" name="entry.1354911129" value="Probably not"><span>Probably not</span></label><label class="option"><input type="radio" name="entry.1354911129" value="No"><span>No</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label">What is your opinion on the proposed moderation team expansion? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.1503952322" value="Strongly support" required><span>Strongly support</span></label><label class="option"><input type="radio" name="entry.1503952322" value="Support"><span>Support</span></label><label class="option"><input type="radio" name="entry.1503952322" value="Neutral"><span>Neutral</span></label><label class="option"><input type="radio" name="entry.1503952322" value="Oppose"><span>Oppose</span></label><label class="option"><input type="radio" name="entry.1503952322" value="Strongly oppose"><span>Strongly oppose</span></label><label class="option"><input type="radio" name="entry.1503952322" value="I need more information"><span>I need more information</span></label></div>
+      </div>
+
+      <div class="section-title">Policy priorities & open feedback</div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">28.</span>What would you change about the subreddit if you had the opportunity? <span class="required">*</span></label>
+        <textarea name="entry.2146981678" required placeholder="Your answer"></textarea>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">29.</span>What is the single biggest problem facing r/MemeExchangeCommunism right now? <span class="required">*</span></label>
+        <textarea name="entry.2061822752" required placeholder="Your answer"></textarea>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">30.</span>Is there anything else you want the moderation team to know? <span class="required">*</span></label>
+        <textarea name="entry.40684574" required placeholder="Your answer"></textarea>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">31.</span>Balanced Thursday — do you support introducing it as a regular initiative? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.608533856" value="Strongly support" required><span>Strongly support</span></label><label class="option"><input type="radio" name="entry.608533856" value="Support"><span>Support</span></label><label class="option"><input type="radio" name="entry.608533856" value="Neutral"><span>Neutral</span></label><label class="option"><input type="radio" name="entry.608533856" value="Oppose"><span>Oppose</span></label><label class="option"><input type="radio" name="entry.608533856" value="Strongly oppose"><span>Strongly oppose</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">32.</span>Anti-Extremism, Misogyny and Hate Bans — do you support stronger enforcement? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.1371009135" value="Strongly support" required><span>Strongly support</span></label><label class="option"><input type="radio" name="entry.1371009135" value="Support"><span>Support</span></label><label class="option"><input type="radio" name="entry.1371009135" value="Neutral"><span>Neutral</span></label><label class="option"><input type="radio" name="entry.1371009135" value="Oppose"><span>Oppose</span></label><label class="option"><input type="radio" name="entry.1371009135" value="Strongly oppose"><span>Strongly oppose</span></label></div>
+      </div>
+      <div class="question" data-required>
+        <label class="question-label"><span class="question-number">33.</span>Anti-BKEF — do you support measures against bots and artificial engagement? <span class="required">*</span></label>
+        <div class="options"><label class="option"><input type="radio" name="entry.654412897" value="Strongly support" required><span>Strongly support</span></label><label class="option"><input type="radio" name="entry.654412897" value="Support"><span>Support</span></label><label class="option"><input type="radio" name="entry.654412897" value="Neutral"><span>Neutral</span></label><label class="option"><input type="radio" name="entry.654412897" value="Oppose"><span>Oppose</span></label><label class="option"><input type="radio" name="entry.654412897" value="Strongly oppose"><span>Strongly oppose</span></label></div>
+      </div>
+      <div class="question">
+        <label class="question-label">What other bills or policy changes would you like the moderation team to consider?</label>
+        <textarea name="entry.1926082538" placeholder="Your answer"></textarea>
+      </div>
+
+      <div class="submit-row">
+        <button class="clear-button" type="reset">Clear form</button>
+        <button class="submit-button" type="submit">Submit feedback</button>
+      </div>
+    </form>
+    <section id="success">
+      <div class="success-mark">✓</div>
+      <h2>Feedback submitted</h2>
+      <p>Thank you for helping improve r/MemeExchangeCommunism.</p>
+    </section>
+  </main>
+
+  <script>
+    const root = document.documentElement;
+    const themeButton = document.getElementById('theme-btn');
+    const savedTheme = localStorage.getItem('mec-theme');
+    if (savedTheme) root.dataset.theme = savedTheme;
+    themeButton.textContent = root.dataset.theme === 'light' ? '☀' : '☾';
+    themeButton.addEventListener('click', () => {
+      root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+      localStorage.setItem('mec-theme', root.dataset.theme);
+      themeButton.textContent = root.dataset.theme === 'light' ? '☀' : '☾';
+    });
+
+    const form = document.getElementById('survey');
+    const requiredQuestions = [...document.querySelectorAll('.question[data-required]')];
+    const progressFill = document.getElementById('progress-fill');
+    const progressLabel = document.getElementById('progress-label');
+    const errorMessage = document.getElementById('error-message');
+
+    function questionAnswered(question) {
+      const controls = [...question.querySelectorAll('input,textarea')];
+      return controls.some(control => {
+        if (control.type === 'radio' || control.type === 'checkbox') return control.checked;
+        return control.value.trim().length > 0;
+      });
+    }
+    function updateProgress() {
+      const answered = requiredQuestions.filter(questionAnswered).length;
+      progressFill.style.width = `${answered / 33 * 100}%`;
+      progressLabel.textContent = `${answered} / 33`;
+    }
+    form.addEventListener('change', updateProgress);
+    form.addEventListener('input', updateProgress);
+
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const unanswered = requiredQuestions.filter(question => !questionAnswered(question));
+      document.querySelectorAll('.field-error').forEach(el => el.classList.remove('field-error'));
+      if (unanswered.length) {
+        errorMessage.style.display = 'block';
+        unanswered.forEach(question => question.querySelectorAll('input,textarea').forEach(el => el.classList.add('field-error')));
+        unanswered[0].scrollIntoView({behavior:'smooth', block:'center'});
+        return;
+      }
+      errorMessage.style.display = 'none';
+      form.querySelector('.submit-button').textContent = 'Submitting…';
+      form.submit();
+      setTimeout(() => {
+        form.style.display = 'none';
+        document.querySelector('.progress').style.display = 'none';
+        document.getElementById('success').style.display = 'block';
+      }, 700);
+    });
+    form.addEventListener('reset', () => {
+      setTimeout(() => {
+        document.querySelectorAll('.field-error').forEach(el => el.classList.remove('field-error'));
+        errorMessage.style.display = 'none';
+        updateProgress();
+      }, 0);
+    });
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold:.08 });
+    document.querySelectorAll('.question').forEach(question => observer.observe(question));
+  </script>
+</body>
+</html>

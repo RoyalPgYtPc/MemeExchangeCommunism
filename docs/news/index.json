@@ -1,5 +1,185 @@
 [
 {
+  "file": "announcements.html?id=1vg64ro",
+  "title": "Use the correct content tags when posting",
+  "desc": "The moderation team asks members to correctly tag sensitive, offensive and NSFW content.",
+  "banner": "",
+  "tag": "Announcement",
+  "date": "2026-08-05",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1q2z7wn",
+  "title": "MemeCoin V4.5 introduces Project Obsidian Anti-Cheat V2 beta",
+  "desc": "The V4.5 announcement introduced OBAC V2, a larger-scale anti-cheat system, and invited active users to beta test it.",
+  "banner": "",
+  "tag": "MemeCoin",
+  "date": "2026-01-03",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1psysry",
+  "title": "MemeCoin Dashboard V4.0 release announcement",
+  "desc": "The V4.0 release plan covered new flair tiers, rotating quests, shop discounts, profile controls and interface improvements.",
+  "banner": "",
+  "tag": "MemeCoin",
+  "date": "2025-12-22",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1ps3vlc",
+  "title": "Reminder: there is no official MemeCoin cryptocurrency",
+  "desc": "The moderation team disavowed real-world crypto tokens claiming a connection to the subreddit’s internal currency.",
+  "banner": "",
+  "tag": "Announcement",
+  "date": "2025-12-21",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1nsiqjk",
+  "title": "MemeCoin integration: invitation for developers and testers",
+  "desc": "The early integration post invited volunteer developers and testers and outlined the planned earn-and-spend mechanics.",
+  "banner": "",
+  "tag": "MemeCoin",
+  "date": "2025-09-28",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1u969t8",
+  "title": "3× Meme Currency bonus",
+  "desc": "A short announcement titled “3x Meme Currency Bonus.”",
+  "banner": "",
+  "tag": "MemeCoin",
+  "date": "2026-06-18",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1u7et6j",
+  "title": "Summer 3× Meme Currency bonuses announced for June 18",
+  "desc": "A short post announced summer 3× Meme Currency bonuses for June 18.",
+  "banner": "",
+  "tag": "MemeCoin",
+  "date": "2026-06-16",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1ru9j18",
+  "title": "2× Meme Currency bonus announced",
+  "desc": "A brief announcement promoted a 2× Meme Currency bonus for the day.",
+  "banner": "",
+  "tag": "MemeCoin",
+  "date": "2026-03-15",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1qu14kw",
+  "title": "Join the Meme Currency Bot prerelease and canary tests",
+  "desc": "The team invited users to test near-release V4.5 features and experimental V5 builds on separate subreddits.",
+  "banner": "",
+  "tag": "MemeCoin",
+  "date": "2026-02-02",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1q90k0z",
+  "title": "Meme Currency Bot update: “26 September 2025”",
+  "desc": "The archived post is titled “Meme Currency Bot 26 September 2025”; no body text is available.",
+  "banner": "",
+  "tag": "MemeCoin",
+  "date": "2026-01-10",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1ojsl9s",
+  "title": "Meme Currency V2 major update patch notes",
+  "desc": "The V2 announcement points to a separate document containing the patch notes.",
+  "banner": "",
+  "tag": "Update",
+  "date": "2025-10-30",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1o8det7",
+  "title": "MemeCoin launch delayed; 2× earnings promised for launch day",
+  "desc": "The post said Reddit app approval delayed launch by a day and promised doubled earnings for the first 24 hours.",
+  "banner": "",
+  "tag": "MemeCoin",
+  "date": "2025-10-16",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1o7ktu6",
+  "title": "Meme Currency app beta scheduled for the next day",
+  "desc": "A short post announced that the Meme Currency app beta was expected the following day.",
+  "banner": "",
+  "tag": "MemeCoin",
+  "date": "2025-10-15",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1o6d0sa",
+  "title": "Meme Currency app preview shared on the test subreddit",
+  "desc": "The announcement directed members to preview the new app on a separate test subreddit.",
+  "banner": "",
+  "tag": "MemeCoin",
+  "date": "2025-10-14",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1nrzbdo",
+  "title": "Currency Bot and game release planned for October 15",
+  "desc": "The team announced an October 15 target release for the Meme Currency bot and game.",
+  "banner": "",
+  "tag": "MemeCoin",
+  "date": "2025-09-27",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1tq001t",
+  "title": "Community vote: create a place to share concerns and experiences",
+  "desc": "A vote was proposed on establishing a dedicated place for members to report concerns and experiences.",
+  "banner": "",
+  "tag": "Announcement",
+  "date": "2026-05-28",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1qwkx49",
+  "title": "Community celebrates 5 million views",
+  "desc": "The announcement congratulated members on reaching five million views.",
+  "banner": "",
+  "tag": "Milestone",
+  "date": "2026-02-05",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1q8gjsd",
+  "title": "100,000 weekly visitors and a Top 100 ranking",
+  "desc": "The post celebrated 100,000 weekly visitors, a Top 100 Reddit Memes ranking and the community’s growth.",
+  "banner": "",
+  "tag": "Milestone",
+  "date": "2026-01-09",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1o0rlya",
+  "title": "A future moderator election is under consideration",
+  "desc": "The post said a moderator election was possible but not confirmed, and encouraged interested members to get involved.",
+  "banner": "",
+  "tag": "Election",
+  "date": "2025-10-07",
+  "pinned": false
+},
+{
+  "file": "announcements.html?id=1lv0q4b",
+  "title": "Two months since the community began: a reflection",
+  "desc": "A two-month reflection looked back on the subreddit’s origins, community principles and growth to more than 700 members.",
+  "banner": "",
+  "tag": "Milestone",
+  "date": "2025-07-08",
+  "pinned": false
+},
+{
   "file": "wa2ma7mi.html",
   "title": "We are 2 months and 700 members in",
   "desc": "[ARCHIVED]",

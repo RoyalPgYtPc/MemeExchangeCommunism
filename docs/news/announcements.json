@@ -1,0 +1,388 @@
+[
+  {
+    "id": "1vg64ro",
+    "title": "Use the correct content tags when posting",
+    "date": "2026-08-05",
+    "author": "u/CertainYam8162",
+    "tag": "Announcement",
+    "summary": "The moderation team asks members to correctly tag sensitive, offensive and NSFW content.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1vg64ro/important_announcement/",
+    "sections": [
+      {
+        "heading": "Correct tagging is required",
+        "paragraphs": [
+          "The moderation team reiterated that sensitive/offensive and NSFW memes must be marked with the appropriate tag before they are posted. The same expectation applies when this material is shared in comments under otherwise unmarked posts.",
+          "Posts without the required tag may now be removed rather than manually tagged and approved by moderators. The change is intended to keep the community clearly labelled and reduce avoidable moderation work."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1q2z7wn",
+    "title": "MemeCoin V4.5 introduces Project Obsidian Anti-Cheat V2 beta",
+    "date": "2026-01-03",
+    "author": "u/Stunning-Host-5936",
+    "tag": "MemeCoin",
+    "summary": "The V4.5 announcement introduced OBAC V2, a larger-scale anti-cheat system, and invited active users to beta test it.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1q2z7wn/official_announcement_memecoin_v45_and_obac_v2/",
+    "sections": [
+      {
+        "heading": "A new anti-cheat beta",
+        "paragraphs": [
+          "The MemeCoin V4.5 announcement described Project Obsidian Anti-Cheat V2 (OBAC V2) as the full implementation following a limited V1 test. The post said the system would protect the economy through abuse and manipulation detection, real-time monitoring, trust-based scoring, and safeguards against bot activity and coordinated abuse.",
+          "The team invited active MemeCoin users to sign up for beta testing ahead of deployment. Further participation details were to follow."
+        ],
+        "points": [
+          "The post described the currency system as roughly 60 MB of source code across balances, rewards, shops, events, monitoring and enforcement.",
+          "The beta was presented as a final validation phase before wider release."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1psysry",
+    "title": "MemeCoin Dashboard V4.0 release announcement",
+    "date": "2025-12-22",
+    "author": "u/CertainYam8162",
+    "tag": "MemeCoin",
+    "summary": "The V4.0 release plan covered new flair tiers, rotating quests, shop discounts, profile controls and interface improvements.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1psysry/official_release_announcement_memecoin_dashboard/",
+    "sections": [
+      {
+        "heading": "Progression and shop updates",
+        "paragraphs": [
+          "The MemeCoin Development Team said V4.0 had completed final testing and was scheduled for December 27, 2025. The announced update expanded the flair ladder from ten to twelve tiers, adding Cosmic Memer at 50,000 MC and Divine Memer at 100,000 MC."
+        ],
+        "points": [
+          "The Collector achievement would require all twelve flairs.",
+          "Daily and weekly objectives would be selected randomly from pools of eight each, with three of each active per reset.",
+          "New quests would cover quick posts, comment engagement, transfers and content creation; weekly rewards could reach 900 MC.",
+          "Administrators would be able to run timed percentage discounts on shop categories."
+        ]
+      },
+      {
+        "heading": "Profiles, privacy and polish",
+        "paragraphs": [
+          "The announcement also described public profiles accessible from leaderboard entries and visibility controls for balances, activity statistics, asset collections and daily streaks. Settings would be grouped by category, bug and conduct reports combined into one form, and quest types colour-coded."
+        ],
+        "points": [
+          "The post said existing balances, inventory and achievements would carry over.",
+          "Privacy settings were announced as public by default, with the option to change them after launch."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1ps3vlc",
+    "title": "Reminder: there is no official MemeCoin cryptocurrency",
+    "date": "2025-12-21",
+    "author": "u/CertainYam8162",
+    "tag": "Announcement",
+    "summary": "The moderation team disavowed real-world crypto tokens claiming a connection to the subreddit’s internal currency.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1ps3vlc/official_announcement_no_official_memecoin_mc/",
+    "sections": [
+      {
+        "heading": "MemeCoin is an internal community currency",
+        "paragraphs": [
+          "The team warned that outside tokens were being promoted as if they were connected to the subreddit. The announcement clarified that MCIC is an internal currency used within the community and that the subreddit does not create, endorse or support real-world $MC tokens.",
+          "Members were told not to invest in such tokens, share wallet information or interact with them. The team said to trust only balances and transactions visible within the subreddit and to report suspicious activity to moderators."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1nsiqjk",
+    "title": "MemeCoin integration: invitation for developers and testers",
+    "date": "2025-09-28",
+    "author": "u/CertainYam8162",
+    "tag": "MemeCoin",
+    "summary": "The early integration post invited volunteer developers and testers and outlined the planned earn-and-spend mechanics.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1nsiqjk/meme_currency_integration_announcement_we_also/",
+    "sections": [
+      {
+        "heading": "Building the community currency",
+        "paragraphs": [
+          "The team announced that MemeCoin was in development and called for volunteer developers and testers to help design, test and improve it. The post directed interested members to the project’s Trello board and moderator mail."
+        ],
+        "points": [
+          "The initial plan awarded 10 MC for a post and 5 MC for a comment.",
+          "The post listed penalties for rule violations, and described custom flairs as a shop purchase.",
+          "Planned leaderboards included top balances and longest streaks.",
+          "The announcement described the system as in progress, with balance syncing and additional flairs still being worked on."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1u969t8",
+    "title": "3× Meme Currency bonus",
+    "date": "2026-06-18",
+    "author": "u/CertainYam8162",
+    "tag": "MemeCoin",
+    "summary": "A short announcement titled “3x Meme Currency Bonus.”",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1u969t8/3x_meme_currency_bonus/",
+    "sections": [
+      {
+        "heading": "Bonus announcement",
+        "paragraphs": [
+          "The archived post announces a 3× Meme Currency bonus. It contains no additional text specifying the eligible activity or duration; see the original post for any attached details."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1u7et6j",
+    "title": "Summer 3× Meme Currency bonuses announced for June 18",
+    "date": "2026-06-16",
+    "author": "u/CertainYam8162",
+    "tag": "MemeCoin",
+    "summary": "A short post announced summer 3× Meme Currency bonuses for June 18.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1u7et6j/3x_meme_currency_bonuses_on_18_june_for_summer/",
+    "sections": [
+      {
+        "heading": "A summer bonus day",
+        "paragraphs": [
+          "The archived announcement says 3× Meme Currency bonuses would run on June 18 for summer. The post has no further text describing terms or eligible actions."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1ru9j18",
+    "title": "2× Meme Currency bonus announced",
+    "date": "2026-03-15",
+    "author": "u/CertainYam8162",
+    "tag": "MemeCoin",
+    "summary": "A brief announcement promoted a 2× Meme Currency bonus for the day.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1ru9j18/2x_meme_currency_today/",
+    "sections": [
+      {
+        "heading": "Daily bonus",
+        "paragraphs": [
+          "The post title announces 2× Meme Currency for the day. The archived post contains no additional details about which activities qualified."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1qu14kw",
+    "title": "Join the Meme Currency Bot prerelease and canary tests",
+    "date": "2026-02-02",
+    "author": "u/CertainYam8162",
+    "tag": "MemeCoin",
+    "summary": "The team invited users to test near-release V4.5 features and experimental V5 builds on separate subreddits.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1qu14kw/apply_to_become_an_early_tester_for_the_meme/",
+    "sections": [
+      {
+        "heading": "Two testing tracks",
+        "paragraphs": [
+          "The call for testers described V4.5 as a prerelease track for nearly finished features and balance adjustments, and V5 as a faster-changing canary track that could contain bugs. Participants would get early access and were encouraged to send feedback."
+        ],
+        "points": [
+          "Testing would take place on separate subreddits.",
+          "Test progress, balances and rewards would be isolated; nothing earned in testing would carry over to the main subreddit."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1q90k0z",
+    "title": "Meme Currency Bot update: “26 September 2025”",
+    "date": "2026-01-10",
+    "author": "u/CertainYam8162",
+    "tag": "MemeCoin",
+    "summary": "The archived post is titled “Meme Currency Bot 26 September 2025”; no body text is available.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1q90k0z/meme_currency_bot_26_september_2025/",
+    "sections": [
+      {
+        "heading": "Archived post",
+        "paragraphs": [
+          "The post’s title references the Meme Currency Bot and September 26, 2025, but its archived text is empty. The original Reddit post is linked for context."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1ojsl9s",
+    "title": "Meme Currency V2 major update patch notes",
+    "date": "2025-10-30",
+    "author": "u/CertainYam8162",
+    "tag": "Update",
+    "summary": "The V2 announcement points to a separate document containing the patch notes.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1ojsl9s/v2_patch_notes_for_meme_currencymajor_update/",
+    "sections": [
+      {
+        "heading": "Patch notes",
+        "paragraphs": [
+          "The Reddit post announced a major V2 update and linked to a Google Drive document for the detailed patch notes."
+        ],
+        "points": [
+          "The source document is linked directly from the original Reddit announcement."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1o8det7",
+    "title": "MemeCoin launch delayed; 2× earnings promised for launch day",
+    "date": "2025-10-16",
+    "author": "u/CertainYam8162",
+    "tag": "MemeCoin",
+    "summary": "The post said Reddit app approval delayed launch by a day and promised doubled earnings for the first 24 hours.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1o8det7/meme_currency_2xpimportant/",
+    "sections": [
+      {
+        "heading": "One-day delay and launch bonus",
+        "paragraphs": [
+          "MemeCoin was expected to go live on October 16, 2025, but the post said Reddit Admin app approval was taking longer than expected. The integration was moved to the following day.",
+          "As an apology for the delay, the team announced 2× Meme Currency earnings for the first 24 hours after launch."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1o7ktu6",
+    "title": "Meme Currency app beta scheduled for the next day",
+    "date": "2025-10-15",
+    "author": "u/CertainYam8162",
+    "tag": "MemeCoin",
+    "summary": "A short post announced that the Meme Currency app beta was expected the following day.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1o7ktu6/meme_currency_app_beta_tomorrowignore_the_image/",
+    "sections": [
+      {
+        "heading": "Beta timing",
+        "paragraphs": [
+          "The post title announced a Meme Currency app beta for the following day. The archived post has no further text."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1o6d0sa",
+    "title": "Meme Currency app preview shared on the test subreddit",
+    "date": "2025-10-14",
+    "author": "u/CertainYam8162",
+    "tag": "MemeCoin",
+    "summary": "The announcement directed members to preview the new app on a separate test subreddit.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1o6d0sa/check_out_the_new_meme_currency_app_on_the/",
+    "sections": [
+      {
+        "heading": "Try the test build",
+        "paragraphs": [
+          "The post invited members to check out the new Meme Currency app on the MemeExchangeCommunism test subreddit and identified r/cordisdie2025 as the test community."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1nrzbdo",
+    "title": "Currency Bot and game release planned for October 15",
+    "date": "2025-09-27",
+    "author": "u/North_Potential_4713",
+    "tag": "MemeCoin",
+    "summary": "The team announced an October 15 target release for the Meme Currency bot and game.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1nrzbdo/currency_botgame_release/",
+    "sections": [
+      {
+        "heading": "Release target",
+        "paragraphs": [
+          "The announcement said the Meme Currency bot/game, being developed by the post author and u/CertainYam8162, was planned for release on October 15, 2025. Members were asked to stay tuned and keep posting memes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1tq001t",
+    "title": "Community vote: create a place to share concerns and experiences",
+    "date": "2026-05-28",
+    "author": "u/CertainYam8162",
+    "tag": "Announcement",
+    "summary": "A vote was proposed on establishing a dedicated place for members to report concerns and experiences.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1tq001t/vote_establish_a_place_where_people_can/",
+    "sections": [
+      {
+        "heading": "A proposal for member feedback",
+        "paragraphs": [
+          "The post invited the community to vote on establishing a place where members could confidently report concerns and share their experiences. Its archived body points to a Reddit short link for the proposal."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1qwkx49",
+    "title": "Community celebrates 5 million views",
+    "date": "2026-02-05",
+    "author": "u/Stunning-Host-5936",
+    "tag": "Milestone",
+    "summary": "The announcement congratulated members on reaching five million views.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1qwkx49/5million_views_hit_today_congratulations_to_all/",
+    "sections": [
+      {
+        "heading": "Five million views",
+        "paragraphs": [
+          "The post marked the subreddit reaching five million views and congratulated the community. The archived post contains no additional body text."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1q8gjsd",
+    "title": "100,000 weekly visitors and a Top 100 ranking",
+    "date": "2026-01-09",
+    "author": "u/CertainYam8162",
+    "tag": "Milestone",
+    "summary": "The post celebrated 100,000 weekly visitors, a Top 100 Reddit Memes ranking and the community’s growth.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1q8gjsd/big_news_for_the_community_today/",
+    "sections": [
+      {
+        "heading": "A growing community",
+        "paragraphs": [
+          "The announcement said the subreddit had reached 100,000 weekly visitors and a Top 100 ranking in Reddit’s Memes category. It credited posters, commenters and lurkers for the growth."
+        ],
+        "points": [
+          "The post reported more than two million visits, 3,500 posts, 13,200 members and 60,800 comments.",
+          "It also highlighted the launch and ongoing development of the Meme Currency system."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1o0rlya",
+    "title": "A future moderator election is under consideration",
+    "date": "2025-10-07",
+    "author": "u/CertainYam8162",
+    "tag": "Election",
+    "summary": "The post said a moderator election was possible but not confirmed, and encouraged interested members to get involved.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1o0rlya/we_might_be_having_a_mod_election_soon_its_not/",
+    "sections": [
+      {
+        "heading": "Election not yet confirmed",
+        "paragraphs": [
+          "The team said it might hold a moderator election, while emphasizing that no election had been confirmed. Members interested in running were encouraged to build a reputation in the community."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1lv0q4b",
+    "title": "Two months since the community began: a reflection",
+    "date": "2025-07-08",
+    "author": "u/CertainYam8162",
+    "tag": "Milestone",
+    "summary": "A two-month reflection looked back on the subreddit’s origins, community principles and growth to more than 700 members.",
+    "source": "https://www.reddit.com/r/memeexchangecommunism/comments/1lv0q4b/two_months_since_the_meme_revolution_began_a/",
+    "sections": [
+      {
+        "heading": "Two months of community building",
+        "paragraphs": [
+          "The reflection marked two months since the subreddit began and described its creation as a response to changes in another community. It framed the new subreddit and the United Coalition of Memes around meme freedom, transparent elected moderation, and an environment that is safe while leaving room for creative expression.",
+          "The post acknowledged that the community had experienced boycotts, campaigns and disruptive behaviour, and described moderation action as an effort to protect the space rather than silence disagreement."
+        ],
+        "points": [
+          "The post celebrated more than 700 members.",
+          "It highlighted elected moderators, image comments, accountability and member participation as parts of the community’s identity."
+        ]
+      }
+    ]
+  }
+]
